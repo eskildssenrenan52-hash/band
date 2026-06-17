@@ -1,0 +1,115 @@
+{
+  "name": "PlayerProfile",
+  "type": "object",
+  "properties": {
+    "player_name": {
+      "type": "string",
+      "default": "Commander"
+    },
+    "level": {
+      "type": "number",
+      "default": 1
+    },
+    "xp": {
+      "type": "number",
+      "default": 0
+    },
+    "credits": {
+      "type": "number",
+      "default": 500
+    },
+    "gems": {
+      "type": "number",
+      "default": 10
+    },
+    "energy": {
+      "type": "number",
+      "default": 100
+    },
+    "max_energy": {
+      "type": "number",
+      "default": 100
+    },
+    "current_world": {
+      "type": "number",
+      "default": 1
+    },
+    "current_level": {
+      "type": "number",
+      "default": 1
+    },
+    "total_stars": {
+      "type": "number",
+      "default": 0
+    },
+    "turrets_unlocked": {
+      "type": "string",
+      "default": "[]"
+    },
+    "achievements": {
+      "type": "string",
+      "default": "[]"
+    },
+    "commander_class": {
+      "type": "string",
+      "enum": [
+        "tactician",
+        "engineer",
+        "psionic",
+        "warlord"
+      ],
+      "default": "tactician"
+    },
+    "skill_points": {
+      "type": "number",
+      "default": 0
+    },
+    "skill_tree": {
+      "type": "string",
+      "default": "{}"
+    },
+    "prestige_level": {
+      "type": "number",
+      "default": 0
+    },
+    "daily_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "highest_wave": {
+      "type": "number",
+      "default": 0
+    },
+    "total_enemies_killed": {
+      "type": "number",
+      "default": 0
+    },
+    "total_damage_dealt": {
+      "type": "number",
+      "default": 0
+    },
+    "inventory": {
+      "type": "string",
+      "default": "[]"
+    },
+    "equipped_skins": {
+      "type": "string",
+      "default": "{}"
+    },
+    "research_progress": {
+      "type": "string",
+      "default": "{}"
+    },
+    "completed_levels": {
+      "type": "string",
+      "default": "{}"
+    },
+    "settings": {
+      "type": "string",
+      "default": "{}"
+    }
+  },
+  "required": [
+    "player_name"
+  ]
+}
